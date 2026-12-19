@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Georgi Fitnev – Senior Software Engineer</title>
+<meta name="description" content="Senior software engineer in Sofia, Bulgaria, with nine years across automotive, energy and scientific software.">
+<meta property="og:title" content="Georgi Fitnev – Senior Software Engineer">
+<meta property="og:description" content="Automotive, energy and scientific software. 9+ years shipping real-time and data-heavy systems.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2300758f'/><text x='50' y='68' font-size='56' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'>GF</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f3; --surface:#ffffff; --ink:#14202b; --muted:#566573; --line:#d3dae0;
+  --teal:#00758f; --teal-ink:#005a70; --amber:#c9831a; --slate:#6b7783;
+  --on-seg:#ffffff;
+  --head:"Familjen Grotesk","Segoe UI",system-ui,sans-serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f161c; --surface:#17212a; --ink:#e6ecf0; --muted:#9aa8b4; --line:#2a3743;
+    --teal:#35b4cf; --teal-ink:#6fd0e4; --amber:#e3a447; --slate:#7f8c98; --on-seg:#0f161c;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--teal-ink)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0}
+p{margin:0 0 1em;max-width:68ch}
+
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font:700 1.1rem var(--head);color:var(--ink);text-decoration:none}
+nav a{margin-left:20px;color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--teal-ink)}
+@media (max-width:640px){nav a:nth-child(n+4){display:none}}
+
+.hero{padding:72px 0 40px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:700;letter-spacing:-.02em}
+.hero .role{font:600 clamp(1.15rem,2.6vw,1.5rem) var(--head);color:var(--teal-ink);margin:10px 0 22px}
+.hero p.lead{font-size:1.2rem;color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font:600 1rem var(--head);text-decoration:none;border:2px solid var(--teal)}
+.btn.main{background:var(--teal);color:var(--on-seg)}
+.btn.main:hover{background:var(--teal-ink);border-color:var(--teal-ink)}
+.btn.alt{color:var(--teal-ink)}
+.btn.alt:hover{background:var(--surface)}
+
+/* career strip: widths proportional to months worked, Aug 2017 – Dec 2026 */
+.strip{margin:48px 0 0}
+.strip h2{font-size:1rem;font-weight:600;color:var(--muted);margin-bottom:12px;font-family:var(--body)}
+.bar{display:flex;height:84px;border-radius:8px;overflow:hidden;gap:3px}
+.seg{padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;color:var(--on-seg);text-decoration:none;min-width:0}
+.seg b{font:700 1.05rem var(--head)}
+.seg span{font-size:.85rem;opacity:.95;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seg.sci{flex:47;background:var(--slate)}
+.seg.auto{flex:53;background:var(--teal)}
+.seg.en{flex:11;background:var(--amber)}
+.seg:hover{filter:brightness(1.08)}
+.years{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin-top:6px}
+@media (max-width:640px){.seg.en span{display:none}.seg.en{padding:8px}.seg.en b{font-size:.8rem}}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:28px}
+.hero+section{border-top:0}
+
+/* experience */
+.job{display:grid;grid-template-columns:200px 1fr;gap:8px 32px;padding:0 0 36px}
+.job .when{color:var(--muted);font-size:.95rem}
+.job .when strong{display:block;font:700 1.05rem var(--head);color:var(--ink)}
+.job h3{font-size:1.25rem;margin-bottom:8px}
+.job ul{margin:0 0 14px;padding-left:1.1em;max-width:68ch}
+.job li{margin-bottom:6px}
+@media (max-width:720px){.job{grid-template-columns:1fr}}
+details{background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-top:10px}
+summary{cursor:pointer;padding:12px 16px;font:600 1rem var(--head);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--teal-ink);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details .in{padding:0 16px 14px;border-top:1px solid var(--line);padding-top:12px}
+details .in p{margin-bottom:.6em}
+.stack{color:var(--muted);font-size:.92rem}
+.proj-meta{color:var(--muted);font-size:.9rem;font-weight:400;font-family:var(--body)}
+
+/* side projects */
+.side{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:6px;padding:24px}
+.card+.card,.side .card:nth-child(2){border-left-color:var(--amber)}
+.card h3{font-size:1.3rem;margin-bottom:4px}
+.card .tag{color:var(--muted);font-size:.95rem;margin-bottom:14px}
+.card ul{padding-left:1.1em;margin:0 0 14px}
+.card li{margin-bottom:6px}
+.note{font-size:.92rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px;margin-top:6px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px 32px;margin:0}
+.skills dt{font:700 1rem var(--head);margin-bottom:4px}
+.skills dd{margin:0;color:var(--muted)}
+
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.edu h3{font-size:1.1rem}
+.edu p{color:var(--muted);margin:2px 0 0}
+
+#contact p.big{font:600 clamp(1.4rem,3.2vw,2rem) var(--head);max-width:30ch}
+footer{padding:28px 0 48px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Georgi Fitnev</a>
+    <nav aria-label="Main">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Side projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <h1>Georgi Fitnev</h1>
+    <p class="role">Senior Software Engineer · Sofia, Bulgaria</p>
+    <p class="lead">I build software where hardware, real-time data and scalable architecture meet. Over nine years I’ve shipped in three industries: scientific computing, automotive and renewable energy.</p>
+    <p>My strongest work is in-vehicle software for cars. I also design backends, data pipelines and web apps, and I use AI tools to move faster on code and debugging.</p>
+    <div class="cta">
+      <a class="btn main" href="mailto:georgifitnev@gmail.com">Email me</a>
+      <a class="btn alt" href="https://github.com/GeorgiFitnev">GitHub profile</a>
+      <a class="btn alt" href="#experience">See my experience</a>
+    </div>
+
+    <div class="strip">
+      <h2>Career, drawn to scale</h2>
+      <div class="bar" role="img" aria-label="Career timeline: scientific computing 2017 to 2021, automotive 2021 to 2026, energy 2026 to present">
+        <a class="seg sci" href="#ppresearch"><b>Scientific</b><span>PPResearch, 2017–2021</span></a>
+        <a class="seg auto" href="#digital-lights"><b>Automotive</b><span>Digital Lights, 2021–2026</span></a>
+        <a class="seg en" href="#celtis"><b>Energy</b><span>Celtis, 2026–</span></a>
+      </div>
+      <div class="years"><span>2017</span><span>2021</span><span>2026</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+
+    <article class="job" id="celtis">
+      <div class="when"><strong>Celtis</strong>Jan 2026 – present<br>Energy management</div>
+      <div>
+        <h3>Senior Software Engineer</h3>
+        <ul>
+          <li>Modernized the core platform to the latest language version, improving security, stability and runtime performance.</li>
+          <li>Designed and built an automated pipeline for daily exports in the strict ETSRO standard.</li>
+          <li>Built a centralized file upload and management center to speed up onboarding of new client facilities.</li>
+          <li>Monitor system health to keep the platform available and reliable.</li>
+        </ul>
+        
+      </div>
+    </article>
+
+    <article class="job" id="digital-lights">
+      <div class="when"><strong>Digital Lights</strong>Aug 2021 – Jan 2026<br>Automotive</div>
+      <div>
+        <h3>Automotive Software Engineer</h3>
+        <ul>
+          <li>Worked on one OEM’s in-vehicle HMI across five generations (versions 7 to 10), from bug fixing to building a new version from scratch.</li>
+          <li>Moved the HMI to a new Android-based platform. The new app is more stable, maintainable and testable.</li>
+          <li>Backend logic for core applications, connected to the vehicle’s internal networks.</li>
+          <li>The delivery of HMI Version 8 was the reason the OEM continued with us on Versions 9 and 10.</li>
+        </ul>
+        <details>
+          <summary>HMI Version 10 <span class="proj-meta">2024 – 2026</span></summary>
+          <div class="in"><p>Built from the ground up, focused on the core applications. I helped define the architecture, implemented new features and kept the system stable and fast.</p></div>
+        </details>
+        <details>
+          <summary>HMI Version 9 <span class="proj-meta">2024 – 2026</span></summary>
+          <div class="in"><p>Part of the major transition to a new platform. I handled significant change requests and bug fixes, and developed and maintained backend logic for critical applications. This project is where my modern app-development skills solidified.</p></div>
+        </details>
+        <details>
+          <summary>AUTOSAR bugfixing <span class="proj-meta">Oct – Dec 2023</span></summary>
+          <div class="in"><p>Debugged and optimized a complex codebase for the AUTOSAR system, improving stability and reliability by quickly getting to grips with existing code.</p></div>
+        </details>
+        <details>
+          <summary>HMI Versions 8 and 7 <span class="proj-meta">2021 – 2023</span></summary>
+          <div class="in"><p>Led key change requests and extensive bug fixing on Version 8, and resolved critical bugs on Version 7. Large-scale automotive code.</p></div>
+        </details>
+      </div>
+    </article>
+
+    <article class="job" id="ppresearch">
+      <div class="when"><strong>PPResearch</strong>Aug 2017 – Jul 2021<br>Scientific computing</div>
+      <div>
+        <h3>Scientific &amp; Applied Programming Specialist</h3>
+        <ul>
+          <li>Wrote and tested scientific software for surface extraction from large seismic survey data: parallel algorithms, 3D visualization and data compression.</li>
+          <li>Presented “Quality optimization of levelset-derived meshes” at the Bulgarian Academy of Sciences.</li>
+        </ul>
+        <details>
+          <summary>SEAM Life of Field <span class="proj-meta">2018 – 2021</span></summary>
+          <div class="in"><p>Seismic image processing and 3D surface extraction, with a highly parallel implementation on heterogeneous hardware. Extracted reservoir, salt and seafloor meshes and ran field simulations.</p></div>
+        </details>
+        <details>
+          <summary>Noble Energy <span class="proj-meta">2019</span></summary>
+          <div class="in"><p>Parallel seismic surface extraction software whose output fed a computational model assessing wellbore stability for a proposed oil well.</p></div>
+        </details>
+        <details>
+          <summary>WebSegy <span class="proj-meta">2020 – 2021</span></summary>
+          <div class="in"><p>A web interface to specialized in-house software. It extracts a 3D mesh from seismic data, shows it in the browser on desktop and mobile, and applies filters to improve image quality.</p></div>
+        </details>
+        <details>
+          <summary>Company website <span class="proj-meta">2020</span></summary>
+          <div class="in"><p>Designed and launched the company website on my own, and ran SEO optimization that improved search rankings and organic traffic.</p></div>
+        </details>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when"><strong>Earlier</strong>2015 – 2020</div>
+      <div>
+        <ul>
+          <li><b>Scale Focus</b> (contract, Mar – Jun 2020): backend developer on a renewable-energy monitoring app and an order-tracking integration, in a Scrum team of 5.</li>
+          <li><b>SKA Vision</b> (2015 – 2016): supervisor organizing workflow, delegating tasks and reporting on team performance.</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Side projects</h2>
+    <p>Two projects I build in my own time, with AI-assisted development. Both are public so you can read the code.</p>
+    <div class="side">
+      <article class="card">
+        <h3>KartTracker</h3>
+        <p class="tag">Race management for endurance karting pit crews</p>
+        <ul>
+          <li>Reads a live race timing feed and pushes updates to the browser in real time.</li>
+          <li>Custom parser for the timing provider’s protocol, built from real captured data and covered by tests.</li>
+          <li>Compares your latest lap with the fastest recent laps in the same category, and analyzes pace before and after pit stops.</li>
+          <li>Can record a race and replay it through the same parser.</li>
+        </ul>
+        <p class="stack">Java, Spring Boot, React</p>
+        <p class="note"><a href="https://github.com/GeorgiFitnev/kart-tracker">View on GitHub</a></p>
+      </article>
+      <article class="card">
+        <h3>VhodHub</h3>
+        <p class="tag">Management platform for apartment buildings in Bulgaria</p>
+        <ul>
+          <li>Role-based access for managers, owners, tenants and porters, with switchable building contexts.</li>
+          <li>Fee generation (equal, per resident or by ownership share) and payments allocated first-in, first-out.</li>
+          <li>Database design that prevents data from crossing between buildings, plus a push-notification outbox.</li>
+          <li>One shared mobile codebase for Android and iOS.</li>
+        </ul>
+        <p class="stack">Java, Spring Boot, Kotlin Multiplatform</p>
+        <p class="note">Status: early MVP in active development; the mobile screens are not built yet. <a href="https://github.com/GeorgiFitnev/vhodhub">View on GitHub</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div><dt>Core</dt><dd>C++, Kotlin, PHP</dd></div>
+      <div><dt>Strengths</dt><dd>Automotive software, real-time data, 3D graphics, data pipelines</dd></div>
+      <div><dt>Languages</dt><dd>Bulgarian (native), English (fluent), German (basic)</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="edu">
+      <div><h3>BSc Computer Science</h3><p>Sofia University, Faculty of Mathematics and Informatics, 2015 – 2020</p></div>
+      <div><h3>Sofia High School of Mathematics</h3><p>2010 – 2015. Competed in national Informatics and Mathematics competitions.</p></div>
+      <div><h3>Programming in C</h3><p>MNKnowledge course, 2018. Embedded programming and basic hardware examination.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="big">Looking for my next role. If you have an interesting one, I’d like to hear about it.</p>
+    <div class="cta">
+      <a class="btn main" href="mailto:georgifitnev@gmail.com">georgifitnev@gmail.com</a>
+      <a class="btn alt" href="https://github.com/GeorgiFitnev">github.com/GeorgiFitnev</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Georgi Fitnev · Sofia, Bulgaria</div>
+</footer>
+</body>
+</html>
